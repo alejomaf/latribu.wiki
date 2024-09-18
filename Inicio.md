@@ -1,1 +1,1 @@
-Bienvenido a la wiki de La Tribu
+Bienvenido a la wiki de La Tribu.

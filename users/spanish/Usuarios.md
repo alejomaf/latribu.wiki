@@ -1,6 +1,4 @@
-# Usuarios
-
-## ¿Qué es un usuario?
+# ¿Qué es un usuario?
 
 Un **usuario** es cualquier persona registrada dentro de tu gimnasio. Los usuarios pueden tener diferentes estados:
 
@@ -10,7 +8,7 @@ Un **usuario** es cualquier persona registrada dentro de tu gimnasio. Los usuari
 - **Superusuario**: El usuario puede gestionar una o más instalaciones.
 - **Administrador**: El usuario tiene permisos para gestionar la aplicación y todas las instalaciones.
 
-## ¿Cómo puedo crear un usuario?
+# ¿Cómo puedo crear un usuario?
 
 1. Para crear un usuario, dirígete a la sección de usuario dentro de una instalación. [¿Cómo accedo a las instalaciones?](Instalaciones#cómo-accedo-a-las-instalaciones)
 

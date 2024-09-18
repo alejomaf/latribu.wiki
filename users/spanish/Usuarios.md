@@ -12,7 +12,7 @@ Un **usuario** es cualquier persona registrada dentro de tu gimnasio. Los usuari
 
 ## ¿Cómo puedo crear un usuario?
 
-1. Para crear un usuario, dirígete a la sección de usuario dentro de una instalación. [¿Cómo accedo a las instalaciones?](/facilities/spanish/Instalaciones.md)
+1. Para crear un usuario, dirígete a la sección de usuario dentro de una instalación. [¿Cómo accedo a las instalaciones?](Instalaciones#cómo-accedo-a-las-instalaciones)
 
    ![Seleccionar opción de usuario](/users/assets/select_user_option.png)
 

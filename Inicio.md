@@ -1,6 +1,6 @@
 Bienvenido a la wiki de La Tribu.
 
-![Logo de La Tribu](/assets/logo.png)
+![Logo de La Tribu](https://github.com/alejomaf/latribu/wiki/assets/logo.png)
 
 # Preguntas Frecuentes
 

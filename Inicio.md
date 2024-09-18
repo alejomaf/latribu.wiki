@@ -1,5 +1,7 @@
 Bienvenido a la wiki de La Tribu.
 
+![Logo de La Tribu](/assets/logo.png)
+
 # Preguntas Frecuentes
 
 - [¿Cómo creo un usuario?](Usuarios#cómo-creo-un-usuario)

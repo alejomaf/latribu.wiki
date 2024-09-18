@@ -14,11 +14,11 @@ Un **usuario** es cualquier persona registrada dentro de tu gimnasio. Los usuari
 
 1. Para crear un usuario, dirígete a la sección de usuario dentro de una instalación. [¿Cómo accedo a las instalaciones?](Instalaciones#cómo-accedo-a-las-instalaciones)
 
-   ![Seleccionar opción de usuario](https://github.com/alejomaf/latribu.wiki.git/users/assets/select_user_option.png)
+   ![Seleccionar opción de usuario](https://github.com/alejomaf/latribu/wiki/users/assets/select_user_option.png)
 
 2. Haz clic en el botón con un signo más (+) para agregar un nuevo usuario.
 
-   ![Agregar usuario](https://github.com/alejomaf/latribu.wiki.git/users/assets/add_user.png)
+   ![Agregar usuario](https://github.com/alejomaf/latribu/wiki/users/assets/add_user.png)
 
 3. Completa los campos requeridos y haz clic en el botón "Guardar". 
     - **Nombre/s**.

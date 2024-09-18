@@ -29,9 +29,9 @@ En el momento en que se renueva, TAMBIÉN, se crea una nueva subscripción futur
 1. Para poder crearle una subscripción a un usuario primero accederemos a una instalación. ([¿Cómo accedo a las instalaciones?](Instalaciones#cómo-accedo-a-las-instalaciones))
 2. Una vez dentro, accederemos al apartado de usuarios.
 3. Seleccionaremos el usuario al que queremos crearle una subscripción.
-![Entrar en el apartado de usuarios y seleccionar usuario](https://github.com/alejomaf/latribu/wiki/subscriptions/assets/enter_to_facility_users_and_click_on_user)
+![Entrar en el apartado de usuarios y seleccionar usuario](https://github.com/alejomaf/latribu/wiki/subscriptions/assets/enter_to_facility_users_and_click_on_user.png)
 4. Dentro del perfil del usuario veremos un apartado llamado **Subscripciones activas** y debajo un botón que pone **Crear nueva subscripción**. Pulsaremos en dicho botón. 
-![Crear nueva subscripción](https://github.com/alejomaf/latribu/wiki/subscriptions/assets/click_on_create_new_subscription_button)
+![Crear nueva subscripción](https://github.com/alejomaf/latribu/wiki/subscriptions/assets/click_on_create_new_subscription_button.png)
 
 ## Proceso para crear una subscripción
 

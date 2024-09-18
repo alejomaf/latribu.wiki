@@ -6,6 +6,6 @@ Las instalaciones son gestionadas por *superusuarios* o *administradores*.
 ## ¿Cómo accedo a las instalaciones?
 
 1. Para acceder a las instalaciones iniciaremos sesión con nuestra cuenta de administrador y pulsaremos dentro de donde dice "Instalaciones".
-    ![Seleccionar opción de instalaciones](/facilities/assets/click_on_all_facilities.png)
+    ![Seleccionar opción de instalaciones](https://github.com/alejomaf/latribu.wiki.git/facilities/assets/click_on_all_facilities.png)
 2. Seleccionaremos la instalación a la que queremos acceder.
-    ![Seleccionar instalación](/facilities/assets/all_facilities.png)
+    ![Seleccionar instalación](https://github.com/alejomaf/latribu.wiki.git/facilities/assets/all_facilities.png)

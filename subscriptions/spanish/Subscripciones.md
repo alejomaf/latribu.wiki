@@ -47,3 +47,15 @@ En el momento en que se renueva, TAMBIÉN, se crea una nueva subscripción futur
 5. Se establecerá el precio de la subscripción, descuento en caso de ser necesario y se marcará la casilla de repetir descuento si se desea que el descuento se aplique en las siguientes renovaciones.
 
 6. Por último se marcará el estado del pedido y en caso de querer enviar una factura al cliente, se marcará la casilla de "Notificar por correo electrónico".
+
+## ¿Cómo renovar o cancelar una subscripción?
+
+### Renovar o cancelar una subscripción desde la vista de usuario
+
+1. Seguiremos los pasos de [¿Cómo creo una subscripción a un usuario?](#cómo-creo-una-subscripción-a-un-usuario) hasta llegar al apartado de **Subscripciones activas**.
+2. En ese recuadro, en el caso de que un usuario tenga subscripciones activas aparecerán dos botones:
+
+- **Dar de baja todas las subscripciones**. Este botón cancelará todas las subscripciones activas del usuario y sus subscripciones futuras. ([¿Qué es una subscripción futura a una subscripción?](#renovación-automática---subscripción-futura-a-una-subscripción))
+- **Renovar todas las subscripciones**. Este botón renovará todas las subscripciones activas del usuario y creará una nueva subscripción futura a cada una de ellas, en el caso de que tenga una subscripción futura vinculada a ella.
+
+![Renovar o cancelar todas las subscripciones de un usuario](https://github.com/alejomaf/latribu/wiki/subscriptions/assets/renew_or_cancel_user_subscriptions.png)

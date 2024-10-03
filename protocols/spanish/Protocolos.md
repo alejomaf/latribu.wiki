@@ -12,4 +12,5 @@ Ahora pueden ocurrir dos cosas:
 - El usuario ya está registrado. [¿Cómo creo una subscripción a un usuario?](Subscripciones#cómo-creo-una-subscripción-a-un-usuario)
 - El usuario no está registrado. [¿Cómo creo un usuario?](Usuarios#cómo-creo-un-usuario)
 - El usuario está registrado y ya tiene una subscripción activa. [¿Cómo renovar o cancelar una subscripción?](Subscripciones##como-renovar-o-cancelar-una-subscripción)
+- El usuario está domiciliado. [¿Cómo renovar una subscripción domiciliada?](Subscripciones##renovar-una-subscripción-domiciliada)
 

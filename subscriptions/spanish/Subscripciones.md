@@ -48,9 +48,9 @@ En el momento en que se renueva, TAMBIÉN, se crea una nueva subscripción futur
 
 6. Por último se marcará el estado del pedido y en caso de querer enviar una factura al cliente, se marcará la casilla de "Notificar por correo electrónico".
 
-## ¿Cómo renovar o cancelar una subscripción?
+# ¿Cómo renovar o cancelar una subscripción?
 
-### Renovar o cancelar una subscripción desde la vista de usuario
+## Renovar o cancelar una subscripción desde la vista de usuario
 
 1. Seguiremos los pasos de [¿Cómo creo una subscripción a un usuario?](#cómo-creo-una-subscripción-a-un-usuario) hasta llegar al apartado de **Subscripciones activas**.
 2. En ese recuadro, en el caso de que un usuario tenga subscripciones activas aparecerán dos botones:
@@ -59,3 +59,14 @@ En el momento en que se renueva, TAMBIÉN, se crea una nueva subscripción futur
 - **Renovar todas las subscripciones**. Este botón renovará todas las subscripciones activas del usuario y creará una nueva subscripción futura a cada una de ellas, en el caso de que tenga una subscripción futura vinculada a ella.
 
 ![Renovar o cancelar todas las subscripciones de un usuario](https://github.com/alejomaf/latribu/wiki/subscriptions/assets/renew_or_cancel_user_subscriptions.png)
+
+## Renovar una subscripción domiciliada
+
+1. Para iniciar el proceso de renovación de una subscripción domiciliada nos dirigiremos a la vista de instalación y pulsaremos en la barra lateral izquierda donde pone: **Subscripciones**.
+2. En la parte superior izquierda veremos un único botón con el símbolo de "Recargar". Pulsaremos en dicho botón.
+3. Al pulsar sobre este botón veremos todas las subscripciones domiciliadas que están pendientes de pago. Pulsaremos en el recuadro izquierdo al lado de cada nombre para seleccionar las subscripciones que queremos renovar.
+4. Pulsaremos en el botón con la flecha hacia la derecha para desplazar todas esas subscripciones al recuadro de la derecha.
+5. **Importante**. Aquí podremos generar un Excel con todas las cuentas domiciliadas que hemos seleccionado. Para ello pulsaremos en el botón superior del recuadro donde se encuentran que pone "Generar excel de domiciliación".
+6. Por último, pulsaremos en el botón de "Renovar subscripciones". 
+7. Adicionalmente, podemos generar un excel global con todas las domiciliaciones renovadas este mes. Para ello pulsaremos abajo del todo donde pone "Generar excel mensual de domiciliación".
+
